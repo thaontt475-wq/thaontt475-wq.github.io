@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiệm tóc của Thảo</title>
+  <style>
+    :root{
+      --brand:#e91e63; --ink:#222; --muted:#666; --bg:#fafafa; --card:#fff; --line:#ececec;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+    .wrap{max-width:900px;margin:0 auto;padding:0 16px}
+    header{background:linear-gradient(135deg,#fff,#ffe2eb);border-bottom:1px solid var(--line)}
+    .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+    .logo{font-weight:800;color:var(--ink);text-decoration:none}
+    nav{display:flex;gap:12px;flex-wrap:wrap}
+    nav a{text-decoration:none;color:var(--ink);padding:6px 10px;border-radius:8px}
+    nav a:hover{background:#f6f6f6}
+    .hero{padding:22px 0;text-align:center}
+    .hero h1{margin:6px 0 4px;font-size:clamp(24px,4.5vw,36px)}
+    .hero p{margin:0;color:var(--muted)}
+    .btn{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:10px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700}
+    /* Sections */
+    section{padding:18px 0}
+    h2{margin:0 0 8px;color:var(--brand);font-size:22px}
+    .sub{margin:0 0 12px;color:var(--muted)}
+    /* Cards */
+    .grid{display:grid;gap:12px}
+    @media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+    .card b{display:block;margin:6px 0 4px}
+    /* Bảng giá */
+    table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+    th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left}
+    th{background:#fff5f8;width:60%}
+    /* Footer */
+    footer{border-top:1px solid var(--line);background:#fff;color:var(--muted)}
+    .foot{padding:16px 0;text-align:center}
+    .pill{display:inline-block;background:#fff;border:1px solid #ffd2e0;color:#b3003f;padding:4px 10px;border-radius:999px;font-size:12px}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="#">💇‍♀️ Tiệm tóc của Thảo</a>
+      <nav>
+        <a href="#dich-vu">Dịch vụ</a>
+        <a href="#bang-gia">Bảng giá</a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <div class="wrap hero">
+    <div class="pill">Mở cửa: 8:00 – 21:00 (T2–CN)</div>
+    <h1>Đẹp hơn mỗi ngày cùng Thảo</h1>
+    <p>Cắt – Uốn – Nhuộm – Dưỡng phục hồi. Không gian sạch, thợ tận tâm.</p>
+    <a class="btn" href="tel:09xxxxxxxx">Gọi đặt lịch vào sđt 0123456789</a>
+  </div>
+
+  <!-- Dịch vụ -->
+  <section id="dich-vu" class="wrap">
+    <h2>Dịch vụ nổi bật</h2>
+    <p class="sub">Chọn gói phù hợp với mái tóc và lịch trình của bạn.</p>
+    <div class="grid">
+      <div class="card">
+        <div style="font-size:36px">✂️</div>
+        <b>Cắt & tạo kiểu</b>
+        <div>Gội – cắt – sấy tạo kiểu theo khuôn mặt.</div>
+      </div>
+      <div class="card">
+        <div style="font-size:36px">🎨</div>
+        <b>Nhuộm thời trang</b>
+        <div>Bảng màu nhẹ nhàng, lên tông đúng ý.</div>
+      </div>
+      <div class="card">
+        <div style="font-size:36px">💧</div>
+        <b>Dưỡng phục hồi</b>
+        <div>Phục hồi tóc khô xơ, bóng mượt tự nhiên.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bảng giá -->
+  <section id="bang-gia" class="wrap">
+    <h2>Bảng giá tham khảo</h2>
+    <table aria-label="Bảng giá">
+      <tr><th>Cắt gội sấy</th><td>80.000 – 120.000đ</td></tr>
+      <tr><th>Uốn/Ép (tóc ngắn-dài)</th><td>280.000 – 480.000đ</td></tr>
+      <tr><th>Nhuộm toàn đầu</th><td>350.000 – 650.000đ</td></tr>
+      <tr><th>Dưỡng phục hồi</th><td>150.000 – 300.000đ</td></tr>
+    </table>
+    <p class="sub">* Giá có thể thay đổi tùy độ dài & tình trạng tóc.</p>
+  </section>
+
+  <!-- Liên hệ -->
+  <section id="lien-he" class="wrap">
+    <h2>Liên hệ & Địa chỉ</h2>
+    <div class="card" style="display:grid;gap:6px">
+      <div><b>Địa chỉ:</b>ICTU</div>
+      <div><b>Điện thoại:</b> <a href="tel:09xxxxxxxx">0123456789</a></div>
+      <div><b>Facebook:</b> <a href="#">Thảo</a></div>
+      <div><b>Giờ mở cửa:</b> 8:00 – 21:00 (T2–CN)</div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap foot">© 2025 Tiệm tóc của Thảo — Hẹn bạn tại salon!</div>
+  </footer>
+</body>
+</html>
